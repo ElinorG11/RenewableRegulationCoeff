@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/35547089/README.md)
-# RenewableRegulationCoeff
+# Renewable Regulation Coefficient Identification
 
 Code and data for the paper
 
