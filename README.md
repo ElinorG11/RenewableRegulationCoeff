@@ -157,4 +157,4 @@ The random numbers depend on the MATLAB release, so small differences are expect
 
 ## Contact
 
-Elinor Ginzburg Ganz, Technion - Israel Institute of Technology, elinor.g12@gmail.com
+Elinor Ginzburg Ganz, Technion - Israel Institute of Technology, elinor.g@campus.technion.ac.il
